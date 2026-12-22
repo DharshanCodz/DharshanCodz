@@ -1,0 +1,24 @@
+{
+  "name": "dharshancodz",
+  "version": "1.0.0",
+  "description": "I'm passionate about building software, exploring Linux, and learning how cloud infrastructure works.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DharshanCodz/DharshanCodz.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/DharshanCodz/DharshanCodz/issues"
+  },
+  "homepage": "https://github.com/DharshanCodz/DharshanCodz#readme",
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}
