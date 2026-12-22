@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="GitHub statistics: Commits 8, PRs 2, Issues 0, Stars 2, Repos 2" src="profile/cards/stats-light.svg" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="GitHub statistics: Commits 9, PRs 2, Issues 0, Stars 2, Repos 2" src="profile/cards/stats-light.svg" width="49%"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img alt="Code languages" src="profile/cards/languages-light.svg" width="49%"></picture>
 </p>
 
@@ -23,6 +23,13 @@
 
 <p align="center">
   <a href="https://github.com/DharshanCodz"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg"><img alt="GitHub" src="profile/cards/link-github-light.svg" width="23%"></picture></a>
+</p>
+
+
+<h2 align="center">My GitHub Koi</h2>
+
+<p align="center">
+  <img src="koi/koi.gif" width="256" alt="My GitHub Koi"/>
 </p>
 
 <p align="center">
